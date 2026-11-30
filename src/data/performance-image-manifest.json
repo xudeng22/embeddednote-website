@@ -2310,5 +2310,81 @@
   "/og/stillpoint-radar.webp": [
     1200,
     630
+  ],
+  "/uploads/neurband/neurband-board-bottom.webp": [
+    1400,
+    1219
+  ],
+  "/uploads/neurband/neurband-board-bottom-640.webp": [
+    640,
+    557
+  ],
+  "/uploads/neurband/neurband-board-top.webp": [
+    1400,
+    1219
+  ],
+  "/uploads/neurband/neurband-board-top-640.webp": [
+    640,
+    557
+  ],
+  "/uploads/neurband/neurband-flex-schematic.webp": [
+    2200,
+    1556
+  ],
+  "/uploads/neurband/neurband-flex-schematic-640.webp": [
+    640,
+    453
+  ],
+  "/uploads/neurband/neurband-flex.webp": [
+    2000,
+    893
+  ],
+  "/uploads/neurband/neurband-flex-640.webp": [
+    640,
+    286
+  ],
+  "/uploads/neurband/neurband-hero.webp": [
+    1200,
+    1500
+  ],
+  "/uploads/neurband/neurband-hero-640.webp": [
+    640,
+    800
+  ],
+  "/uploads/neurband/neurband-module.webp": [
+    1200,
+    900
+  ],
+  "/uploads/neurband/neurband-module-640.webp": [
+    640,
+    480
+  ],
+  "/uploads/neurband/neurband-pod.webp": [
+    1300,
+    975
+  ],
+  "/uploads/neurband/neurband-pod-640.webp": [
+    640,
+    480
+  ],
+  "/uploads/neurband/neurband-skin-map.webp": [
+    1800,
+    999
+  ],
+  "/uploads/neurband/neurband-skin-map-640.webp": [
+    640,
+    355
+  ],
+  "/uploads/neurband/neurband-video.webp": [
+    1200,
+    1500
+  ],
+  "/uploads/neurband/neurband-video-640.webp": [
+    640,
+    800
+  ],
+  "/og/neurband-wristband.webp": [
+    1200,
+    630
   ]
 }
