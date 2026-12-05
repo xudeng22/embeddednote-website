@@ -2386,5 +2386,81 @@
   "/og/neurband-wristband.webp": [
     1200,
     630
+  ],
+  "/uploads/betterspice/betterspice-ac.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-ac-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-analysis.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-analysis-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-buck.webp": [
+    1200,
+    750
+  ],
+  "/uploads/betterspice/betterspice-buck-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-flyback.webp": [
+    1100,
+    688
+  ],
+  "/uploads/betterspice/betterspice-flyback-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-import.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-import-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-live.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-live-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-mcu-uart.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-mcu-uart-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-models.webp": [
+    1600,
+    1000
+  ],
+  "/uploads/betterspice/betterspice-models-640.webp": [
+    640,
+    400
+  ],
+  "/uploads/betterspice/betterspice-tolerance.webp": [
+    1500,
+    825
+  ],
+  "/uploads/betterspice/betterspice-tolerance-640.webp": [
+    640,
+    352
+  ],
+  "/og/betterspice.webp": [
+    1200,
+    630
   ]
 }
