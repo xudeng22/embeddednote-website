@@ -4,6 +4,7 @@ description: "2026 年 11 月 2 日，树莓派将 16GB Raspberry Pi 5 上调 80
 locale: zh
 translationKey: raspberry-pi-16gb-price-rise-2026
 pubDate: 2026-11-02
+updatedDate: 2026-12-05
 category: mcu-soc
 tags:
   - Raspberry Pi
@@ -18,6 +19,8 @@ sourceUrl: https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-
 seoTitle: "树莓派 5 16GB 再涨 80 美元至 385 美元，CM5 同步涨价"
 seoDescription: "树莓派 2026 年 11 月 2 日调价：Pi 5 16GB 售价 385 美元，CM5 16GB 涨 40 美元，500+ 不变。附 2025—2026 官方价格变化记录及项目选型分析。"
 ---
+
+**2026 年 12 月更新：** 内存压力没有回落。10 月 1 日对 2GB 型号的上调仍然有效：Raspberry Pi 4 2GB 为 **67.50 美元**，Raspberry Pi 5 2GB 为 **77.50 美元**，各涨 12.50 美元。11 月 2 日又把 16GB Pi 5 调到 **385 美元**，所有 16GB Compute Module 5 配置加 **40 美元**。下面的价格表和 BOM 影响仍是当前基线。
 
 2025 年 1 月，16GB 的 Raspberry Pi 5 刚上市时卖 120 美元。到了 2026 年 11 月 2 日，同一档内存配置的官方标价已经来到 **385 美元**。不到两年涨了 265 美元，价格超过首发时的三倍。对曾经习惯用几十美元买块树莓派折腾项目的人来说，这个数字确实有些陌生。
 

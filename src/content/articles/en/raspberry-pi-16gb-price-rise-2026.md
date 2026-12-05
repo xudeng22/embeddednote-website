@@ -4,6 +4,7 @@ description: "Raspberry Pi has raised its 16GB Pi 5 price by $80 to $385 and add
 locale: en
 translationKey: raspberry-pi-16gb-price-rise-2026
 pubDate: 2026-11-02
+updatedDate: 2026-12-05
 category: mcu-soc
 tags:
   - Raspberry Pi
@@ -18,6 +19,8 @@ sourceUrl: https://www.raspberrypi.com/news/price-rises-for-some-16gb-raspberry-
 seoTitle: "Raspberry Pi 5 16GB Hits $385 as Compute Module 5 Prices Rise"
 seoDescription: "The 16GB Raspberry Pi 5 now lists for $385, up $80 on November 2, 2026. Here's the official price history, why 16GB DRAM is difficult to source, and what CM5 users should consider."
 ---
+
+**December 2026 update:** The memory pressure has not reversed. The October 1 increase on the 2GB models still stands: Raspberry Pi 4 2GB is **$67.50** and Raspberry Pi 5 2GB is **$77.50**, each up $12.50. The November 2 change took the 16GB Pi 5 to **$385** and added **$40** to every 16GB Compute Module 5 configuration. The price history and BOM implications below remain the current baseline.
 
 When the 16GB Raspberry Pi 5 launched in January 2025, it cost $120. As of November 2, 2026, the same memory configuration carries a **$385 list price**. That's $265 more in less than two years, and more than three times its launch price. It's a striking number for a board that still looks, at first glance, like the Raspberry Pi 5 people have been using in countless small projects.
 

@@ -4,6 +4,7 @@ description: "A notice dated November 4, 2026 says selected ST product prices wi
 locale: en
 translationKey: st-price-increase-2027
 pubDate: '2026-11-10'
+updatedDate: '2026-12-05'
 category: mcu-soc
 tags:
   - STMicroelectronics
@@ -17,6 +18,8 @@ author: EmbeddedNote
 seoTitle: "ST Price Increase Letter: Selected Product Prices to Rise in 2027"
 seoDescription: "An ST notice dated November 4, 2026 says selected product prices will rise from January 1, 2027. Categories and increase size were not disclosed."
 ---
+
+**December 2026 update:** The January 1, 2027 effective date is unchanged. Trade press also reported an NXP notice for the same date, so the first quarter of 2027 is now a combined ST/NXP price event rather than an ST-only story. The letter still does not name product categories or percentages; ask for part-level confirmation before re-costing a BOM.
 
 A price adjustment notice dated **November 4, 2026** and bearing the letterhead of **STMicroelectronics International N.V.** states that prices for selected products will be raised from **January 1, 2027**.
 
@@ -39,3 +42,5 @@ ST's portfolio covers major semiconductor categories such as MCUs, power devices
 At this stage, the adjustment should not be read as a uniform price increase across all ST products, nor should its size be guessed. Customers should confirm the affected part numbers, adjusted prices, effective date and order cut-off rules with their ST account representatives, and ask whether purchase orders already placed will be affected.
 
 After memory and passive components, this notice brings the cost-transmission issue in the semiconductor supply chain into 2027: will rising operating costs continue to be reflected in chip prices, and which product lines will be affected next?
+
+**December 2026 source:** [NXP reported third 2026 notice, also effective January 1, 2027](https://www.esmchina.com/news/14763.html)

@@ -1,9 +1,10 @@
 ---
-title: 2025 年全球物联网概况：物联网设备数量增长 14%，Wi-Fi+蓝牙+蜂窝物联网三者占比高达80%
-description: IoT Analytics 的 2025 年物联网连接研究：全球设备预计增长 14%，Wi-Fi、蓝牙与蜂窝连接合计占比 78%。
+title: 2026 年全球物联网概况：设备 220–240 亿台，Wi-Fi 和蓝牙仍是主力
+description: 截至 2025 年底，IoT Analytics 统计 211 亿台联网物联网设备；2026 年预测从 219 亿台（Transforma）到 239 亿台（IoT Analytics），Wi-Fi、蓝牙和蜂窝仍占大头。
 locale: zh
 translationKey: state-of-iot-2025-connectivity
 pubDate: '2026-06-01'
+updatedDate: '2026-12-05'
 category: connectivity
 tags:
 - 物联网
@@ -12,13 +13,21 @@ tags:
 - 蜂窝物联网
 - IoT Analytics
 draft: false
-seoTitle: 2025 年全球物联网概况：物联网设备数量增长 14%，Wi-Fi+蓝牙+蜂窝物联网三者占比高达80%
-seoDescription: IoT Analytics 的 2025 年物联网连接研究：全球设备预计增长 14%，Wi-Fi、蓝牙与蜂窝连接合计占比 78%。
+seoTitle: 2026 年全球物联网概况：设备 220–240 亿台，Wi-Fi 和蓝牙仍是主力
+seoDescription: 截至 2025 年底，IoT Analytics 统计 211 亿台联网物联网设备；2026 年预测从 219 亿台到 239 亿台，Wi-Fi、蓝牙和蜂窝仍占大头。
 author: EmbeddedNote
 sourceUrl: https://iot-analytics.com/number-connected-iot-devices/
 ---
 
-根据 IoT Analytics 于 2025 年 10 月发布的预测，全球联网物联网设备数量将在 2025 年同比增长 14%，达到 211 亿台；预计到 2030 年达到 390 亿台，2035 年超过 500 亿台。
+截至 2025 年底，IoT Analytics 的统计是 **211 亿台**联网物联网设备，同比增长 14%。它自己的 2026 年预测是 **239 亿台**；Transforma Insights 给 **219 亿台**，其他机构在 220–228 亿台之间。区间差异来自统计口径和更新时间，不是精确普查。连接结构没有突变：Wi-Fi 32%、蓝牙 24%、蜂窝 22%。
+
+## 2026 年更新：预测区间拉开，三强没变
+
+- **211 亿是 2025 年底的统计，不是 2026 年的实际值。** 2026 年的数字都是预测：IoT Analytics 239 亿、Transforma 219 亿，其他估算在 220–228 亿。
+- **企业 IoT 2025 年增长 13%，达到 3240 亿美元。** IoT Analytics 预计 2026 年增长约 14%，主要来自 AI 相关部署以及中国、印度市场；这是企业支出，不是设备连接数。
+- **短距连接仍是主力。** Wi-Fi 32%、蓝牙 24%、蜂窝 22%，合计 78%。下面 2025 年的技术拆分，仍然是 2026 年规划最可用的基线。
+
+下文保留 2025 年的技术分析；凡是 2026 年的数字，都按预测标注。
 
 ## 2025 年领先的物联网连接技术：Wi-Fi+蓝牙+蜂窝物联网3种技术占所有物联网连接的近 80%
 
@@ -52,10 +61,9 @@ Wi-Fi 占所有物联网连接的 32%。Wi-Fi 仍然是最大的物联网连接�
 
 - LTE Cat-1 bis 正在成为主要的大批量选择，取代 2G 和 3G，并支持销售点、资产跟踪和轻型远程信息处理等应用。
 
-参考链接
+**资料来源**
 
-[https://iotbusinessnews.com/2025/10/30/state-of-iot-2025-number-of-connected-iot-devices-growing-14-to-21-1-billion-globally/
-
-**原始研究：** https://iot-analytics.com/number-connected-iot-devices/](https://iotbusinessnews.com/2025/10/30/state-of-iot-2025-number-of-connected-iot-devices-growing-14-to-21-1-billion-globally/
-
-**原始研究：** https://iot-analytics.com/number-connected-iot-devices/)
+- IoT Analytics，《State of IoT 2025》，2025 年 10 月 28 日：[number-connected-iot-devices](https://iot-analytics.com/number-connected-iot-devices/)
+- IoT Analytics，《State of enterprise IoT 2026》，2026 年 2 月 4 日：[enterprise IoT market](https://iot-analytics.com/state-of-enterprise-iot-from-iot-autonomous-connected-operations/)
+- Transforma Insights 2026 年预测，经 ElektronikFOKUS 报道，2026 年 2 月 2 日：[219 亿台连接](https://www.elektronikfokus.dk/22-milliarder-iot-enheder-i-2026-fem-nye-tendenser/)
+- Axis Intelligence，《IoT Statistics 2026》：[211 亿台与 2026 年估算](https://axis-intelligence.com/iot-statistics)

@@ -1,9 +1,10 @@
 ---
-title: 'State of IoT 2025: Devices Grow 14% as Wi-Fi, Bluetooth and Cellular Dominate'
-description: IoT Analytics projected 21.1 billion connected devices in 2025. Wi-Fi, Bluetooth and cellular account for 78% of connections.
+title: 'State of IoT 2026: 22–24 Billion Devices, Wi-Fi and Bluetooth Still on Top'
+description: At the end of 2025, IoT Analytics counted 21.1 billion connected devices. For 2026, forecasts range from 21.9 billion (Transforma) to 23.9 billion (IoT Analytics); Wi-Fi, Bluetooth and cellular still carry most connections.
 locale: en
 translationKey: state-of-iot-2025-connectivity
 pubDate: '2026-06-01'
+updatedDate: '2026-12-05'
 category: connectivity
 tags:
 - Internet of Things
@@ -12,13 +13,21 @@ tags:
 - Cellular IoT
 - IoT Analytics
 draft: false
-seoTitle: 'State of IoT 2025: Wi-Fi, Bluetooth and Cellular'
-seoDescription: IoT Analytics projected 21.1 billion connected devices in 2025. Wi-Fi, Bluetooth and cellular account for 78% of connections.
+seoTitle: 'State of IoT 2026: 22–24 Billion Devices, Wi-Fi and BLE'
+seoDescription: IoT Analytics counted 21.1 billion connected devices at end-2025. 2026 forecasts range from 21.9 to 23.9 billion; Wi-Fi, Bluetooth and cellular still dominate the mix.
 author: EmbeddedNote
 sourceUrl: https://iot-analytics.com/number-connected-iot-devices/
 ---
 
-In its 2025 outlook, IoT Analytics projected that the number of connected IoT devices worldwide would grow 14% to 21.1 billion in 2025, reach 39 billion by 2030 and surpass 50 billion by 2035.
+At the end of 2025, IoT Analytics counted **21.1 billion connected IoT devices**, up 14% year over year. Its own forecast puts **23.9 billion** devices in 2026; Transforma Insights forecasts **21.9 billion**, and other estimates sit around 22–22.8 billion. The range reflects different counting methods and update dates, not a census. The connectivity mix is not changing quickly: Wi-Fi still carries 32% of connections, Bluetooth 24% and cellular 22%.
+
+## 2026 update: the range widens, the mix does not
+
+- **The base is 21.1 billion, not a 2026 actual.** That is IoT Analytics' end-2025 count. The 2026 figures are forecasts: 23.9 billion from IoT Analytics, 21.9 billion from Transforma, and roughly 22–22.8 billion in other estimates.
+- **Enterprise IoT grew 13% in 2025 to $324 billion.** IoT Analytics expects about 14% growth in 2026, driven by AI-related deployments and demand in China and India. That is enterprise spending, not the same thing as the device count.
+- **Short-range still wins.** Wi-Fi (32%), Bluetooth (24%) and cellular (22%) account for 78% of connections. The 2025 technology breakdown below is still the best available baseline for 2026 planning.
+
+The rest of this article keeps the 2025 technology analysis and numbers; where a figure is a 2026 forecast, it is labelled as one.
 
 ## The three leading IoT connectivity technologies in 2025
 
@@ -52,6 +61,9 @@ IoT Analytics highlights three technology shifts likely to shape cellular IoT gr
 
 **LTE Cat-1 bis:** Emerging as a high-volume option as products migrate away from 2G and 3G, especially payment terminals, asset trackers and lightweight telematics devices.
 
-**Source:** IoT Analytics, *State of IoT 2025* (published October 28, 2025).
+**Sources**
 
-[https://iot-analytics.com/number-connected-iot-devices/](https://iot-analytics.com/number-connected-iot-devices/)
+- IoT Analytics, *State of IoT 2025* (October 28, 2025): [number-connected-iot-devices](https://iot-analytics.com/number-connected-iot-devices/)
+- IoT Analytics, *State of enterprise IoT 2026* (February 4, 2026): [enterprise IoT market](https://iot-analytics.com/state-of-enterprise-iot-from-iot-autonomous-connected-operations/)
+- Transforma Insights 2026 forecast, via ElektronikFOKUS (February 2, 2026): [21.9 billion IoT connections](https://www.elektronikfokus.dk/22-milliarder-iot-enheder-i-2026-fem-nye-tendenser/)
+- Axis Intelligence, *IoT Statistics 2026*: [21.1 billion devices and 2026 estimates](https://axis-intelligence.com/iot-statistics)

@@ -1,9 +1,10 @@
 ---
-title: 'Chip Prices Are Rising Again: What Reports Say About NXP, TI and ADI'
-description: March 2026 reports suggest price changes at NXP, TI and ADI. Review reported increases and which claims still need direct confirmation.
+title: 'Chip Prices Are Heading Into 2027: NXP, TI, ADI and ST'
+description: December 2026 update. NXP's third 2026 notice and ST's January 2027 letter extend the price cycle; the March 2026 baseline and what is still unconfirmed.
 locale: en
 translationKey: semiconductor-price-increases-2026
 pubDate: '2026-03-12'
+updatedDate: '2026-12-05'
 category: mcu-soc
 tags:
 - Semiconductors
@@ -12,10 +13,14 @@ tags:
 - Analog Devices
 - Component Pricing
 draft: false
-seoTitle: '2026 Semiconductor Price Rises: NXP, TI and ADI'
-seoDescription: March 2026 reports suggest price changes at NXP, TI and ADI. Review reported increases and which claims still need direct confirmation.
+seoTitle: '2026–2027 Chip Price Rises: NXP, TI, ADI and ST'
+seoDescription: December 2026 update. NXP's third 2026 notice and ST's January 2027 letter extend the price cycle; the March 2026 baseline and what is still unconfirmed.
 author: EmbeddedNote
 ---
+
+**December 2026 update:** The price cycle has not ended. Trade press reported NXP's third 2026 price notice, for selected products effective **January 1, 2027**. ST's letter dated **November 4, 2026** also sets **January 1, 2027**. Memory and passive-component costs remain the bigger constraint for many BOMs. The March 2026 reporting below is kept as the baseline; for current quotes, use the 2027 notices and confirm at part-number level.
+
+The NXP notice is a reported letter, not a company-verified public price list. ST's letter says “selected products” and does not name categories or percentages. Neither should be read as a uniform increase across a catalog.
 
 A series of reported price increases from major semiconductor vendors has put component costs back in the spotlight. Is the industry moving into another upswing in the semiconductor cycle?
 
@@ -40,3 +45,5 @@ Have you seen these changes in your own component quotes or purchasing costs? Wh
 **Reporting note:** Price ranges above were published in industry and supply-chain coverage; they should not be interpreted as official list prices for every part number. For a purchase decision, confirm current quotes with the manufacturer or authorized distributor.
 
 **Background reporting:** [TrendForce on TI pricing, March 9, 2026](https://www.trendforce.com/news/2026/03/09/news-texas-instruments-reportedly-set-to-raise-prices-again-from-april-1-hikes-could-reach-85/) · [TrendForce on NXP, March 12, 2026](https://www.trendforce.com/news/2026/03/12/news-chip-price-hike-wave-nxp-reportedly-sets-apr-1-increase-as-texas-instruments-infineon-also-raise-prices/) · [TrendForce on ADI, December 19, 2025](https://www.trendforce.com/news/2025/12/19/news-analog-devices-reportedly-plans-10-30-price-hike-from-feb-2026-following-tis-lead/)
+
+**December 2026 sources:** [NXP reported third notice, effective January 1, 2027](https://www.esmchina.com/news/14763.html) · [ST November 4, 2026 notice](https://blog.win-source.net/q-a/sts-latest-price-notice-extends-adjustments-into-2027/)

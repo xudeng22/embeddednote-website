@@ -20,10 +20,10 @@
 /en/category/hardware/*  /en/notes/   301
 /zh/category/hardware/   /zh/notes/   301
 /zh/category/hardware/*  /zh/notes/   301
-/en/category/tools/   /en/notes/   301
-/en/category/tools/*  /en/notes/   301
-/zh/category/tools/   /zh/notes/   301
-/zh/category/tools/*  /zh/notes/   301
+/en/category/tools/   /en/tools/   301
+/en/category/tools/*  /en/tools/   301
+/zh/category/tools/   /zh/tools/   301
+/zh/category/tools/*  /zh/tools/   301
 
 # Default language: send bare hits to the English edition. 302 because the
 # target is a language default, not a permanent move.

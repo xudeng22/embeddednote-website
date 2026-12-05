@@ -1,0 +1,152 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }, { params: { lang: 'zh' } }];
+}
+
+const lang = Astro.params.lang === 'zh' ? 'zh' : 'en';
+const zh = lang === 'zh';
+const translations = { en: '/en/tools/', zh: '/zh/tools/' };
+const title = zh ? '工程工具：SPICE 仿真、BLE 规划与电子纸转换' : 'Engineering Tools: SPICE Simulation, BLE Planning and E-Paper Conversion';
+const description = zh
+  ? 'EmbeddedNote 的工程工具索引：BetterSPICE 实时电路仿真、BLE 吞吐率与传输规划、电子纸图像转换。浏览器里直接可用，附原理和限制说明。'
+  : 'EmbeddedNote engineering tools: BetterSPICE live circuit simulation, a BLE throughput planner and an e-paper image converter. Browser-based, with the engineering notes behind them.';
+
+const tools = [
+  {
+    title: 'BetterSPICE',
+    kind: zh ? '实时电路仿真' : 'Live circuit simulation',
+    desc: zh
+      ? '放下电源和地线就开始跑，导线颜色是电压，示波器随编辑更新；按 F5 再跑完整瞬态、AC、DC，结果和 ngspice 逐点对。'
+      : 'The circuit runs while you draw: wire colour is voltage, the scope follows the edit, and F5 runs a full transient, AC or DC analysis checked against ngspice.',
+    href: `/${lang}/articles/betterspice/`,
+    cta: zh ? '读分析' : 'Read the analysis'
+  },
+  {
+    title: zh ? 'BLE 吞吐率与传输规划器' : 'BLE Throughput & Transfer Planner',
+    kind: zh ? '传输预算' : 'Transfer budget',
+    desc: zh
+      ? '按协商后的 MTU、PHY、DLE、L2CAP 分片和连接事件，估算 BLE 传输时间；给出主导结果的假设。'
+      : 'Estimate BLE transfer time from the negotiated MTU, PHY, DLE, L2CAP fragmentation and connection events, with the assumption that dominates the result.',
+    href: `/${lang}/tools/ble-throughput-calculator/`,
+    cta: zh ? '打开工具' : 'Open tool'
+  },
+  {
+    title: zh ? '电子纸图像转换器' : 'E-Paper Image Converter',
+    kind: zh ? '图像与调色板' : 'Image and palette',
+    desc: zh
+      ? '把照片转成 4、6、8 色电子纸调色板，预览抖动效果并导出像素数据。'
+      : 'Convert photos to 4-, 6- and 8-colour e-paper palettes, preview dithering and export the pixel data.',
+    href: `/${lang}/tools/epaper-image-converter/`,
+    cta: zh ? '打开工具' : 'Open tool'
+  }
+];
+
+const notes = (await getCollection('articles', ({ data }) => !data.draft && data.locale === lang && data.category === 'tools'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+
+const listLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: title,
+  description,
+  url: `https://embeddednote.com/${lang}/tools/`,
+  inLanguage: zh ? 'zh-CN' : 'en',
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: tools.map((tool, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: tool.title,
+      url: `https://embeddednote.com${tool.href}`
+    }))
+  }
+};
+---
+
+<Base
+  lang={lang}
+  title={title}
+  description={description}
+  translations={translations}
+  switchLinks={translations}
+  image="/og/betterspice.webp"
+  imageAlt={zh ? 'BetterSPICE 实时电路仿真器' : 'BetterSPICE live circuit simulator'}
+  activeCategory="tools"
+>
+  <section class="tools-index">
+    <p class="eyebrow">EMBEDDEDNOTE / TOOLS</p>
+    <h1>{zh ? '工作台上和浏览器里的工程工具' : 'Engineering tools for the bench and the browser'}</h1>
+    <p class="tools-lede">
+      {zh
+        ? '三个能直接打开用的工具：一个边画边跑的 SPICE 仿真器，一个算 BLE 传输预算的规划器，一个把照片变成电子纸像素的转换器。下面还有工具类的分析文章。'
+        : 'Three tools you can open and use: a SPICE simulator that runs while you draw, a BLE transfer budget planner, and a photo-to-e-paper pixel converter. Tool notes and analysis are below.'}
+    </p>
+
+    <div class="tools-index-grid">
+      {tools.map((tool, index) => (
+        <a class={`tools-index-card ${index === 0 ? 'is-feature' : ''}`} href={tool.href}>
+          <span class="tools-index-kind">{tool.kind}</span>
+          <strong>{tool.title}</strong>
+          <span class="tools-index-desc">{tool.desc}</span>
+          <span class="tools-index-cta">{tool.cta} <span aria-hidden="true">→</span></span>
+        </a>
+      ))}
+    </div>
+
+    {notes.length > 0 && (
+      <section class="tools-notes" aria-labelledby="tool-notes-title">
+        <div class="tools-notes-head">
+          <h2 id="tool-notes-title">{zh ? '工具笔记' : 'Tool notes'}</h2>
+          <span>{notes.length.toString().padStart(2, '0')} {zh ? '篇' : 'articles'}</span>
+        </div>
+        <div class="tools-note-list">
+          {notes.map((article) => {
+            const slug = article.id.split('/').slice(1).join('/');
+            return (
+              <a class="tools-note" href={`/${lang}/articles/${slug}/`}>
+                <span class="tools-note-date">{article.data.pubDate.toISOString().slice(0, 10)}</span>
+                <strong>{article.data.title}</strong>
+                <span>{article.data.description}</span>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    )}
+  </section>
+  <script type="application/ld+json" set:html={JSON.stringify(listLd)} />
+</Base>
+
+<style>
+  .tools-index { padding-top: clamp(26px, 4vw, 42px); min-width: 0; }
+  .tools-index h1 { margin: 13px 0 14px; }
+  .tools-lede { max-width: 780px; margin: 0 0 26px; color: #58635e; font-size: clamp(15px, 2vw, 18px); line-height: 1.7; }
+  .tools-index-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; margin: 0 0 40px; }
+  .tools-index-card { display: flex; flex-direction: column; gap: 11px; min-width: 0; min-height: 260px; padding: 23px 24px; background: #fbf8f2; border: 1px solid #d0c8bb; border-left: 4px solid #b94530; border-radius: 5px; text-decoration: none !important; color: #17211e !important; transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+  .tools-index-card:hover, .tools-index-card:focus-visible { border-color: #b94530; box-shadow: 0 5px 18px rgba(45,31,17,.1); transform: translateY(-2px); }
+  .tools-index-card:focus-visible { outline: 3px solid #b94530; outline-offset: 3px; }
+  .tools-index-card.is-feature { background: #17211e; border-color: #17211e; border-left-color: #b94530; color: #f8f4ed !important; }
+  .tools-index-kind { font: 700 10px/1.4 system-ui, sans-serif; letter-spacing: .11em; text-transform: uppercase; color: #a63927; }
+  .tools-index-card.is-feature .tools-index-kind { color: #f0a28e; }
+  .tools-index-card strong { display: block; font: 700 clamp(20px, 2vw, 27px)/1.2 Georgia, 'Noto Serif', serif; }
+  .tools-index-desc { display: block; flex: 1; font: 14px/1.65 system-ui, sans-serif; color: #58635e; }
+  .tools-index-card.is-feature .tools-index-desc { color: #c9d3ce; }
+  .tools-index-cta { display: inline-flex; align-items: center; gap: 10px; font: 700 13px/1.2 system-ui, sans-serif; color: #b94530; }
+  .tools-index-card.is-feature .tools-index-cta { color: #f0a28e; }
+  .tools-notes { margin-top: 8px; }
+  .tools-notes-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid #d0c8bb; padding-bottom: 8px; }
+  .tools-notes-head h2 { margin: 0; font-size: 22px; }
+  .tools-notes-head span { font: 600 11px/1.4 system-ui, sans-serif; color: #64716a; }
+  .tools-note-list { display: grid; gap: 0; }
+  .tools-note { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 4px 18px; padding: 17px 0; border-bottom: 1px solid #e2dbcf; text-decoration: none !important; color: #17211e !important; }
+  .tools-note:hover strong { color: #b94530; }
+  .tools-note-date { grid-row: span 2; font: 600 11px/1.5 system-ui, sans-serif; color: #64716a; padding-top: 4px; }
+  .tools-note strong { font: 700 17px/1.35 Georgia, 'Noto Serif', serif; }
+  .tools-note span:last-child { color: #58635e; font: 14px/1.6 system-ui, sans-serif; }
+  @media (max-width: 900px) { .tools-index-grid { grid-template-columns: 1fr; } .tools-index-card { min-height: 0; } }
+  @media (max-width: 600px) { .tools-note { grid-template-columns: 1fr; gap: 5px; } .tools-note-date { grid-row: auto; padding-top: 0; } }
+  @media (prefers-reduced-motion: reduce) { .tools-index-card { transition: none; } .tools-index-card:hover, .tools-index-card:focus-visible { transform: none; } }
+</style>
