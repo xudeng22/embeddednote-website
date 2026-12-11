@@ -1,5 +1,5 @@
 ---
-title: "Pi.MX8：兼容树莓派 CM4 的 i.MX 8M Plus 核心板"
+title: "Github上硬核嵌入式项目之——兼容树莓派 CM4 的 i.MX 8M Plus 核心板，布局布线相当漂亮"
 description: "55×40mm、2×100pin、10 层 2+N+2 HDI：Pi.MX8 把 i.MX 8M Plus 做成了 CM4 兼容核心板，也把布局布线的难点摊开给你看。"
 locale: zh
 translationKey: pi-mx8

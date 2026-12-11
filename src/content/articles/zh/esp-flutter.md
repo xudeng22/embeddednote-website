@@ -1,5 +1,5 @@
 ---
-title: "ESP-FLUTTER：70 克的仿生蝴蝶，靠两颗舵机飞"
+title: "Github上硬核嵌入式项目之——70 克的仿生蝴蝶，靠两颗舵机飞，PCB 只有 68×35mm"
 description: "XIAO ESP32-C3、两颗 7.4V 数字舵机、50 颗 LED，以及一块 68×35mm 的 4 层飞行控制板：ESP-FLUTTER 把扑翼机做成了能复刻的周末项目。"
 locale: zh
 translationKey: esp-flutter

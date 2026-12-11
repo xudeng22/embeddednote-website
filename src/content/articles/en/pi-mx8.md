@@ -1,5 +1,5 @@
 ---
-title: "Pi.MX8: An i.MX 8M Plus Module in a CM4 Footprint"
+title: "Pi.MX8: A CM4-Compatible i.MX 8M Plus Module with a Beautiful PCB Layout"
 description: "A 55 × 40 mm, 200-pin compute module that keeps the Raspberry Pi CM4 outline and puts NXP's i.MX 8M Plus behind a 10-layer 2+N+2 HDI stackup."
 locale: en
 translationKey: pi-mx8
@@ -16,7 +16,7 @@ tags:
 draft: false
 sourceUrl: https://github.com/OV-Tech-GmbH/Pi.MX8
 author: EmbeddedNote
-seoTitle: "Pi.MX8: i.MX 8M Plus on the Raspberry Pi CM4 Footprint"
+seoTitle: "Pi.MX8: CM4-Compatible i.MX 8M Plus Module"
 seoDescription: "Pi.MX8 fits i.MX 8M Plus, LPDDR4, eMMC, Wi-Fi and a GbE PHY into 55 × 40 mm, using a 10-layer 2+N+2 HDI stackup and a CM4-compatible connector."
 ---
 

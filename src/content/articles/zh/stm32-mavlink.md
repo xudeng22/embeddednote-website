@@ -1,5 +1,5 @@
 ---
-title: "STM32-Mavlink：一块 STM32F103 给 Pixhawk 当 MAVLink 副驾"
+title: "Github上硬核嵌入式项目之——一块 STM32F103 挂在 Pixhawk 上，给无人机当 MAVLink 副驾"
 description: "STM32F103RCT6 从 Pixhawk V6X 的 TELEM2 接进去，跑 MAVLink 2、解析遥测、发 20Hz Offboard 速度设定值；代码不大，安全约束写得很细。"
 locale: zh
 translationKey: stm32-mavlink

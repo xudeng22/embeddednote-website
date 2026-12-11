@@ -1,5 +1,5 @@
 ---
-title: "ESP-FLUTTER: A 70 g Bionic Butterfly on Two Servos"
+title: "ESP-FLUTTER: A 70 g Bionic Butterfly on Two Servos and a 68 × 35 mm PCB"
 description: "An ESP32-C3, two 7.4 V digital servos, 50 LEDs and a 68 × 35 mm four-layer board: the hardware and firmware behind a flapping-wing RC butterfly."
 locale: en
 translationKey: esp-flutter
@@ -16,7 +16,7 @@ tags:
 draft: false
 sourceUrl: https://github.com/maximagination1/ESP-FLUTTER
 author: EmbeddedNote
-seoTitle: "ESP-FLUTTER: A 70 g Bionic Butterfly with an ESP32-C3"
+seoTitle: "ESP-FLUTTER: 70 g Bionic Butterfly on Two Servos"
 seoDescription: "ESP-FLUTTER uses a XIAO ESP32-C3, two SDS1601 servos, a 2S LiPo and a 68 × 35 mm four-layer board to fly a 70 g flapping-wing butterfly."
 ---
 

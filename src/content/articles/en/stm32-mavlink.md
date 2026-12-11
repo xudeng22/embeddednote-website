@@ -1,5 +1,5 @@
 ---
-title: "STM32-Mavlink: An STM32F103 Co-Pilot for Pixhawk"
+title: "STM32-Mavlink: An STM32F103 MAVLink Co-Pilot for Pixhawk"
 description: "A bare-metal STM32F103RCT6 hangs off a Pixhawk V6X TELEM2 port, parses MAVLink 2 telemetry and sends 20 Hz Offboard velocity setpoints with hard-coded safety limits."
 locale: en
 translationKey: stm32-mavlink
@@ -15,7 +15,7 @@ tags:
 draft: false
 sourceUrl: https://github.com/epcellic/STM32-Mavlink
 author: EmbeddedNote
-seoTitle: "STM32-Mavlink: STM32F103 as a Pixhawk MAVLink Co-Pilot"
+seoTitle: "STM32-Mavlink: STM32F103 MAVLink Co-Pilot for Pixhawk"
 seoDescription: "STM32F103RCT6 on Pixhawk V6X TELEM2: MAVLink 2 at 921600, DMA plus IDLE receive, 20 Hz Offboard setpoints and multiple return-to-zero safety limits."
 ---
 
