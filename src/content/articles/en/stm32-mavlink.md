@@ -74,3 +74,8 @@ That makes it a useful starting point for someone with a Pixhawk who wants an ST
 - [PX4 CUAV Pixhawk V6X documentation](https://docs.px4.io/main/en/flight_controller/cuav_pixhawk_v6x)
 
 *All images are from the repository README. There is no PCB, schematic or flight video in the repository. The README says MIT, but there is no LICENSE file; confirm with the author before commercial use.*
+
+## Related
+
+- [Pi.MX8: An i.MX 8M Plus Module in a CM4 Footprint](/en/articles/pi-mx8/)
+- [ESP-FLUTTER: A 70 g Bionic Butterfly on Two Servos](/en/articles/esp-flutter/)

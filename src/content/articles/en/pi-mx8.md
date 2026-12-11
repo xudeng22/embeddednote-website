@@ -103,3 +103,8 @@ The IO board is Rev 0.1 and the module is Rev 0.3. The PDFs label the design as 
 - [Altium Pi.MX8 design series: board layout part 1](https://resources.altium.com/p/pimx8-project-chapter-three)
 
 *Images are from the repository's 3D renders and PDF schematic pages. The electronics are CERN-OHL-S-2.0; mechanical and firmware files are listed as forthcoming. Module Rev 0.3 and IO board Rev 0.1 are R&D.*
+
+## Related
+
+- [ESP-FLUTTER: A 70 g Bionic Butterfly on Two Servos](/en/articles/esp-flutter/)
+- [STM32-Mavlink: An STM32F103 Co-Pilot for Pixhawk](/en/articles/stm32-mavlink/)

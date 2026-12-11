@@ -60,7 +60,7 @@ PCB 版把 ESP32-C3、MP2307 降压、电池分压、SI2300 MOSFET、舵机和�
 
 手机连 `Butterfly_RC`，密码 `12345678`，浏览器打开 `192.168.4.1`，Controller 页面用摇杆控制，Preferences 里调舵机中位、上下振幅、频率、波形、转向补偿和低压保护。接 ELRS 时，接收机 TX/RX 接 D9/D10；用 ESP-NOW 就省掉接收机，但遥控器要加一个 ESP32 转发。
 
-固件是 Arduino + PlatformIO，主循环 1ms 一次，`updateWingMotion()` 用 `micros()` 算相位和 deltaTime，输出左右舵机的 PWM；默认 50Hz 刷新，SDS1601 可以到 333Hz，扑翼频率最高 4Hz。转向不是方向舵，而是让左右翅膀的振幅不一样：一边大、一边小，机身就偏过去；代码里还有转向曲线、死区、斜坡和回中。低压保护会锁控制，灯带闪红。固件还带 Cruise/Sport/Hover 三个 profile、sine/triangle 两种波形和 Perch 停栖模式；2S 的低压阈值作者用 7.0–7.2V，触发后锁控制。
+固件是 Arduino + PlatformIO，主循环 1ms 一次，`updateWingMotion()` 用 `micros()` 算相位和 deltaTime，输出左右舵机的 PWM；默认 50Hz 刷新，SDS1601 可以到 333Hz；作者通常把扑翼频率放在 4Hz 左右，代码里的硬上限是 7Hz。转向不是方向舵，而是让左右翅膀的振幅不一样：一边大、一边小，机身就偏过去；代码里还有转向曲线、死区、斜坡和回中。低压保护会锁控制，灯带闪红。固件还带 Cruise/Sport/Hover 三个 profile、sine/triangle 两种波形和 Perch 停栖模式；2S 的低压阈值作者用 7.0–7.2V，触发后锁控制。
 
 ![Preferences 页面](/uploads/esp-flutter/espflutter-preferences.webp)
 
@@ -83,3 +83,8 @@ PCB 版把 ESP32-C3、MP2307 降压、电池分压、SI2300 MOSFET、舵机和�
 **制作视频：** https://youtu.be/5Le4I-1Pf9I
 
 **License：** 固件 PolyForm Noncommercial 1.0.0；商用需授权。
+
+## 相关
+
+- [Pi.MX8：兼容树莓派 CM4 的 i.MX 8M Plus 核心板](/zh/articles/pi-mx8/)
+- [STM32-Mavlink：一块 STM32F103 给 Pixhawk 当 MAVLink 副驾](/zh/articles/stm32-mavlink/)

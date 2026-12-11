@@ -98,3 +98,8 @@ IO 板也还是 Rev 0.1，模块是 Rev 0.3，仓库里的 PDF 明确写着 R&D 
 **视频：** 作者在 Altium 的布局过程（外部链接）：https://youtu.be/4Xt_JHUyDKs ；原理图结构：https://youtu.be/5CH9TqPe0-s
 
 **License：** 电子部分 CERN-OHL-S-2.0；机械和固件在仓库中标注为后续补充。
+
+## 相关
+
+- [ESP-FLUTTER：70 克的仿生蝴蝶，靠两颗舵机飞](/zh/articles/esp-flutter/)
+- [STM32-Mavlink：一块 STM32F103 给 Pixhawk 当 MAVLink 副驾](/zh/articles/stm32-mavlink/)

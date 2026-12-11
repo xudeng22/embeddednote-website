@@ -64,7 +64,7 @@ The board is 1 mm thick. Five pieces plus a stencil cost a little over $13 exclu
 
 The butterfly creates a Wi-Fi access point called `Butterfly_RC` with the password `12345678`. Open `192.168.4.1`, and the Controller tab gives you a joystick; the Preferences tab sets servo trims, upper and lower wing amplitude, servo refresh rate, flap frequency, waveform, steering compensation and the low-voltage cutoff. For ELRS, the receiver's TX/RX go to D9/D10. ESP-NOW removes the receiver, but the radio needs an ESP32 translator in the JR bay.
 
-The firmware is Arduino and PlatformIO. The main loop runs every millisecond; `updateWingMotion()` uses `micros()` to advance phase and deltaTime and writes the two servo PWM channels. The default servo frame is 50 Hz, the SDS1601 can run at 333 Hz, and the flap frequency tops out at 4 Hz. Steering is not a rudder: the code makes one wing's amplitude larger than the other, so the body yaws. There are steering curves, a deadband, a slew limit and a return-to-centre path. The low-voltage failsafe locks the controls and flashes the LED.
+The firmware is Arduino and PlatformIO. The main loop runs every millisecond; `updateWingMotion()` uses `micros()` to advance phase and deltaTime and writes the two servo PWM channels. The default servo frame is 50 Hz, the SDS1601 can run at 333 Hz, and the author runs the flap around 4 Hz; the firmware allows up to 7 Hz. Steering is not a rudder: the code makes one wing's amplitude larger than the other, so the body yaws. There are steering curves, a deadband, a slew limit and a return-to-centre path. The low-voltage failsafe locks the controls and flashes the LED.
 
 ![Preferences page](/uploads/esp-flutter/espflutter-preferences.webp)
 
@@ -91,3 +91,8 @@ The firmware is public, but the licence is PolyForm Noncommercial 1.0.0. Commerc
 - [Elektor build guide](https://www.elektormagazine.com/labs/make-an-esp32-rc-bionic-butterfly-that-flies-esp-flutter)
 
 *The two web-app screenshots come from the repository README. The hardware, schematic and flight photos are from the author's official Elektor build guide, not AI-generated. Firmware licence: PolyForm Noncommercial 1.0.0.*
+
+## Related
+
+- [Pi.MX8: An i.MX 8M Plus Module in a CM4 Footprint](/en/articles/pi-mx8/)
+- [STM32-Mavlink: An STM32F103 Co-Pilot for Pixhawk](/en/articles/stm32-mavlink/)
