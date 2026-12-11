@@ -2462,5 +2462,169 @@
   "/og/betterspice.webp": [
     1200,
     630
+  ],
+  "/uploads/stm32-mavlink/stm32mav-drone.webp": [
+    1600,
+    900
+  ],
+  "/uploads/stm32-mavlink/stm32mav-drone-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/stm32-mavlink/stm32mav-pixhawk.webp": [
+    896,
+    638
+  ],
+  "/uploads/stm32-mavlink/stm32mav-pixhawk-640.webp": [
+    640,
+    456
+  ],
+  "/uploads/stm32-mavlink/stm32mav-stack.webp": [
+    900,
+    900
+  ],
+  "/uploads/stm32-mavlink/stm32mav-stack-640.webp": [
+    640,
+    640
+  ],
+  "/uploads/esp-flutter/espflutter-controller.webp": [
+    640,
+    1325
+  ],
+  "/uploads/esp-flutter/espflutter-controller-640.webp": [
+    640,
+    1325
+  ],
+  "/uploads/esp-flutter/espflutter-flying.webp": [
+    1600,
+    900
+  ],
+  "/uploads/esp-flutter/espflutter-flying-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/esp-flutter/espflutter-parts.webp": [
+    1600,
+    900
+  ],
+  "/uploads/esp-flutter/espflutter-parts-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/esp-flutter/espflutter-pcb-bare.webp": [
+    1600,
+    900
+  ],
+  "/uploads/esp-flutter/espflutter-pcb-bare-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/esp-flutter/espflutter-pcb.webp": [
+    1600,
+    900
+  ],
+  "/uploads/esp-flutter/espflutter-pcb-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/esp-flutter/espflutter-preferences.webp": [
+    640,
+    1334
+  ],
+  "/uploads/esp-flutter/espflutter-preferences-640.webp": [
+    640,
+    1334
+  ],
+  "/uploads/esp-flutter/espflutter-schematic.webp": [
+    1600,
+    900
+  ],
+  "/uploads/esp-flutter/espflutter-schematic-640.webp": [
+    640,
+    360
+  ],
+  "/uploads/pi-mx8/pimx8-b2b.webp": [
+    1600,
+    1130
+  ],
+  "/uploads/pi-mx8/pimx8-b2b-640.webp": [
+    640,
+    452
+  ],
+  "/uploads/pi-mx8/pimx8-block.webp": [
+    1500,
+    1595
+  ],
+  "/uploads/pi-mx8/pimx8-block-640.webp": [
+    640,
+    681
+  ],
+  "/uploads/pi-mx8/pimx8-board.webp": [
+    1600,
+    1067
+  ],
+  "/uploads/pi-mx8/pimx8-board-640.webp": [
+    640,
+    427
+  ],
+  "/uploads/pi-mx8/pimx8-eth.webp": [
+    1600,
+    1130
+  ],
+  "/uploads/pi-mx8/pimx8-eth-640.webp": [
+    640,
+    452
+  ],
+  "/uploads/pi-mx8/pimx8-hdmi.webp": [
+    1600,
+    1130
+  ],
+  "/uploads/pi-mx8/pimx8-hdmi-640.webp": [
+    640,
+    452
+  ],
+  "/uploads/pi-mx8/pimx8-io.webp": [
+    1600,
+    1066
+  ],
+  "/uploads/pi-mx8/pimx8-io-640.webp": [
+    640,
+    426
+  ],
+  "/uploads/pi-mx8/pimx8-stack.webp": [
+    1200,
+    1800
+  ],
+  "/uploads/pi-mx8/pimx8-stack-640.webp": [
+    640,
+    960
+  ],
+  "/uploads/pi-mx8/pimx8-topblock.webp": [
+    1600,
+    1130
+  ],
+  "/uploads/pi-mx8/pimx8-topblock-640.webp": [
+    640,
+    452
+  ],
+  "/uploads/pi-mx8/pimx8-usb.webp": [
+    1600,
+    1130
+  ],
+  "/uploads/pi-mx8/pimx8-usb-640.webp": [
+    640,
+    452
+  ],
+  "/og/stm32-mavlink.webp": [
+    1200,
+    630
+  ],
+  "/og/esp-flutter.webp": [
+    1200,
+    630
+  ],
+  "/og/pi-mx8.webp": [
+    1200,
+    630
   ]
 }
