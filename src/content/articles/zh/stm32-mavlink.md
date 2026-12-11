@@ -65,8 +65,3 @@ README 写得很清楚：这是一份半成品。遥测接收做过 27 分钟零
 **GitHub：** https://github.com/epcellic/STM32-Mavlink
 
 **License：** README 写的是 MIT；仓库里没看到 LICENSE 文件，商用前最好和作者确认一下。
-
-## 相关
-
-- [Pi.MX8：兼容树莓派 CM4 的 i.MX 8M Plus 核心板](/zh/articles/pi-mx8/)
-- [ESP-FLUTTER：70 克的仿生蝴蝶，靠两颗舵机飞](/zh/articles/esp-flutter/)
